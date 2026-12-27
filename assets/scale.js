@@ -1,5 +1,5 @@
 /*
-  Recipe scaling: the ½× / 1× / 2× / 3× picker that _filters/recipe.lua adds
+  Recipe scaling: the ½× / 1× / 2× / 3× / 4× / 5× picker that _filters/recipe.lua adds
   at the top of the Ingredients section. Rewrites the amounts in the ingredient
   list in place; recipes need no special syntax.
 

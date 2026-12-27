@@ -10,7 +10,7 @@ existing Markdown, so posts need no special syntax:
   the hero image (high fetch priority) and its duplicate in the body is removed.
 * Images get alt text when it is empty, lazy loading, async decoding, and
   intrinsic width/height to stop layout shift.
-* A scale picker (½×, 1×, 2×, 3×) is added; assets/scale.js rewrites the
+* A scale picker (½×, 1×, 2×, 3×, 4×, 5×) is added; assets/scale.js rewrites the
   ingredient amounts.
 * A "Keep screen on" switch is added (enabled by assets/head.html when the
   browser supports the Screen Wake Lock API).
@@ -131,6 +131,8 @@ function Pandoc(doc)
         '<label><input type="radio" name="recipe-scale" value="1" checked><span>1×</span></label>',
         '<label><input type="radio" name="recipe-scale" value="2"><span>2×</span></label>',
         '<label><input type="radio" name="recipe-scale" value="3"><span>3×</span></label>',
+        '<label><input type="radio" name="recipe-scale" value="4"><span>4×</span></label>',    
+        '<label><input type="radio" name="recipe-scale" value="5"><span>5×</span></label>',      
         '</fieldset>',
         '<label class="wake-lock" hidden><input type="checkbox" switch role="switch"> Keep screen on</label>',
         '</div>',
