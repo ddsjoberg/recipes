@@ -1,0 +1,27 @@
+---
+title: "Alaska"
+date: "2026-12-26"
+categories: [cocktail,gin]
+---
+
+## Ingredients
+
+- 1 ½ ounces gin
+- ½ ounce yellow Chartreuse
+- 1 dash orange bitters
+- Garnish: lemon twist
+
+## Directions
+
+1. Add the gin, yellow Chartreuse and orange bitters to a mixing glass with ice and stir until well-chilled.
+1. Strain into a chilled cocktail glass.
+1. Garnish with a lemon twist.
+
+## Notes
+
+- Developed in the early 1900s, the Alaska is a close relative of the Martini. Originally made with Old Tom gin, it switched to London dry gin in *The Savoy Cocktail Book* (1930).
+- Because yellow Chartreuse is sweet and deeply herbaceous, a cleaner, more juniper-focused gin works well.
+
+## Source
+
+[Liquor.com](https://www.liquor.com/recipes/alaska/)
