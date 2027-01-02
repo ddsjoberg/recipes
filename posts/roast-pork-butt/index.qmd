@@ -43,6 +43,18 @@ description: "Slow-roasted, fork-tender oven pork butt coated in a simple bold s
 - Slow cooker option: Cook on low for 10 to 12 hours or high for 6 to 8 hours until 195°F to 205°F internally.
 - Southwestern Rub Variation (replaces standard rub): 2 tablespoons chili powder, 1 tablespoon smoked paprika, 1 tablespoon ground cumin, 1 tablespoon dried oregano, 1 teaspoon garlic powder, 1 teaspoon onion powder, 1 teaspoon cayenne pepper, 1/2 teaspoon chipotle powder, 1 tablespoon light brown sugar, 2 teaspoons kosher salt, 1 teaspoon black pepper.
 
+## Alternative Cooking Method (Faster, Sliceable)
+
+Adapted from [NYT Cooking's Porchetta Pork Roast](https://cooking.nytimes.com/recipes/1017068-porchetta-pork-roast). Yields a firmer, cleanly sliceable roast in about 3½ to 4½ hours instead of an all-day low-and-slow cook.
+
+1. Remove the pork from the refrigerator 1 to 2 hours before you want to cook it.
+2. Heat the oven to 450°F (232°C).
+3. Transfer the pork to a rimmed baking sheet and roast for 35 minutes.
+4. Reduce the oven temperature to 325°F (163°C) and cook an additional 2 hours 45 minutes to 4 hours, until a thermometer inserted into the thickest part of the meat reads 180°F (82°C), which gives you sliceable, tender meat. (Bone-in roasts will take longer than boneless ones.)
+
+*Note: Because the standard spice rub includes light brown sugar and paprika, watch the roast closely around the 20-minute mark during the initial 450°F blast (or omit the brown sugar) to prevent scorching.*
+
 ## Source
 
 [Leite's Culinaria (David Leite, adapted from Nick Evans, Love Your Leftovers)](https://leitesculinaria.com/100088/recipes-roast-pork-butt.html)
+- Alternative cooking method: [NYT Cooking — Porchetta Pork Roast](https://cooking.nytimes.com/recipes/1017068-porchetta-pork-roast)
